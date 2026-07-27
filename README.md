@@ -30,3 +30,15 @@ This Power BI dashboard analyzes marketing campaign performance by tracking key 
 - Channel Performance.png
 - Regional Performance.png
 
+## Dashboard Screenshots
+
+### Overview
+![Overview](Marketing%20Campaign%20Dashboard/Campaign%20Overview.png)
+
+### Channel Performance
+![Channel Performance](Marketing%20Campaign%20Dashboard/Channel%20Performance.png)
+
+### Regional Performance
+![Regional Performance](Marketing%20Campaign%20Dashboard/Regional%20Performance.png)
+
+
